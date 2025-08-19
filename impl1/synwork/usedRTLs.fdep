@@ -1,0 +1,6 @@
+#List of actual used RTLs.
+
+File                                                                          Type     IN_PROJECT/INCLUDED/LIBRARY
+
+"/home/werlley/exemplos_lattice_diamond/ecp5u_FPGA_BlinkLed/blink.sv"      verilog                      IN PROJECT
+"/home/werlley/exemplos_lattice_diamond/ecp5u_FPGA_BlinkLed/rst_gen.v"     verilog                      IN PROJECT

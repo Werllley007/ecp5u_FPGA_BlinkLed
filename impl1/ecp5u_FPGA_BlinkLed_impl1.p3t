@@ -1,0 +1,5 @@
+-rem
+-distrce
+-log "ecp5u_FPGA_BlinkLed_impl1.log"
+-o "ecp5u_FPGA_BlinkLed_impl1.csv"
+-pr "ecp5u_FPGA_BlinkLed_impl1.prf"

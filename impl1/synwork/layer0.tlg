@@ -1,0 +1,18 @@
+Selecting top level module blink
+@N: CG364 :"/home/werlley/exemplos_lattice_diamond/ecp5u_FPGA_BlinkLed/rst_gen.v":1:7:1:13|Synthesizing module rst_gen in library work.
+@N: CG179 :"/home/werlley/exemplos_lattice_diamond/ecp5u_FPGA_BlinkLed/rst_gen.v":14:13:14:19|Removing redundant assignment.
+Running optimization stage 1 on rst_gen .......
+Finished optimization stage 1 on rst_gen (CPU Time 0h:00m:00s, Memory Used current: 186MB peak: 186MB)
+@N: CG364 :"/home/werlley/exemplos_lattice_diamond/ecp5u_FPGA_BlinkLed/blink.sv":1:7:1:11|Synthesizing module blink in library work.
+Running optimization stage 1 on blink .......
+Finished optimization stage 1 on blink (CPU Time 0h:00m:00s, Memory Used current: 186MB peak: 186MB)
+Running optimization stage 2 on blink .......
+Finished optimization stage 2 on blink (CPU Time 0h:00m:00s, Memory Used current: 186MB peak: 186MB)
+Running optimization stage 2 on rst_gen .......
+Finished optimization stage 2 on rst_gen (CPU Time 0h:00m:00s, Memory Used current: 186MB peak: 186MB)
+
+For a summary of runtime per design unit, please see file:
+==========================================================
+@L: /home/werlley/exemplos_lattice_diamond/ecp5u_FPGA_BlinkLed/impl1/synwork/layer0.duruntime
+
+

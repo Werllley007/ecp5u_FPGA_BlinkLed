@@ -1,0 +1,4 @@
+@E: CG389 :"/home/werlley/exemplos_lattice_diamond/ecp5u_FPGA_BlinkLed/top.sv":13:8:13:15|Reference to undefined module rst_gen
+@E: Could not find specified top level top (library: work, cell: top)
+@E::Error while linking, aborting.
+

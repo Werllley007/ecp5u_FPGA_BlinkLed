@@ -1,0 +1,1 @@
+ -link  -top  blink  -multisrs  /home/werlley/exemplos_lattice_diamond/ecp5u_FPGA_BlinkLed/impl1/synwork/ecp5u_FPGA_BlinkLed_impl1_comp.srs  -osyn  /home/werlley/exemplos_lattice_diamond/ecp5u_FPGA_BlinkLed/impl1/synwork/ecp5u_FPGA_BlinkLed_impl1_mult.srs  -log  /home/werlley/exemplos_lattice_diamond/ecp5u_FPGA_BlinkLed/impl1/synlog/ecp5u_FPGA_BlinkLed_impl1_multi_srs_gen.srr 

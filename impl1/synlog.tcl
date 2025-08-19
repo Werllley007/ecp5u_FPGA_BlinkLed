@@ -1,0 +1,1 @@
+run_tcl -fg ecp5u_FPGA_BlinkLed_impl1_synplify.tcl

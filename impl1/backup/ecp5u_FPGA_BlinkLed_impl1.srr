@@ -1,0 +1,90 @@
+#Build: Synplify Pro (R) V-2023.09L-2, Build 349R, Sep 17 2024
+#install: /home/werlley/lscc/diamond/3.14/synpbase
+#OS: Linux 
+#Hostname: werlley-ssd
+
+# Mon Aug 18 21:37:01 2025
+
+#Implementation: impl1
+
+
+Copyright (C) 1994-2023 Synopsys, Inc.
+This Synopsys software and all associated documentation are proprietary to Synopsys, Inc.
+and may only be used pursuant to the terms and conditions of a written license agreement
+with Synopsys, Inc. All other use, reproduction, modification, or distribution of the
+Synopsys software or the associated documentation is strictly prohibited.
+Tool: Synplify Pro (R)
+Build: V-2023.09L-2
+Install: /home/werlley/lscc/diamond/3.14/synpbase
+OS: Ubuntu 25.04
+Hostname: werlley-ssd
+max virtual memory: unlimited (bytes)
+max user processes: 62590
+max stack size: 8388608 (bytes)
+
+
+Implementation : impl1
+Synopsys HDL Compiler, Version comp202309synp1, Build 349R, Built Sep 17 2024 08:30:48, @5637152
+
+@N|Running in 64-bit mode
+###########################################################[
+
+Copyright (C) 1994-2023 Synopsys, Inc.
+This Synopsys software and all associated documentation are proprietary to Synopsys, Inc.
+and may only be used pursuant to the terms and conditions of a written license agreement
+with Synopsys, Inc. All other use, reproduction, modification, or distribution of the
+Synopsys software or the associated documentation is strictly prohibited.
+Tool: Synplify Pro (R)
+Build: V-2023.09L-2
+Install: /home/werlley/lscc/diamond/3.14/synpbase
+OS: Ubuntu 25.04
+Hostname: werlley-ssd
+max virtual memory: unlimited (bytes)
+max user processes: 62590
+max stack size: 8388608 (bytes)
+
+
+Implementation : impl1
+Synopsys Verilog Compiler, Version comp202309synp1, Build 349R, Built Sep 17 2024 08:30:48, @5637152
+
+@N|Running in 64-bit mode
+@I::"/home/werlley/lscc/diamond/3.14/synpbase/lib/lucent/ecp5u.v" (library work)
+@I::"/home/werlley/lscc/diamond/3.14/synpbase/lib/lucent/pmi_def.v" (library work)
+@I::"/home/werlley/lscc/diamond/3.14/synpbase/lib/vlog/hypermods.v" (library __hyper__lib__)
+@I::"/home/werlley/exemplos_lattice_diamond/ecp5u_FPGA_BlinkLed/top.sv" (library work)
+@I::"/home/werlley/exemplos_lattice_diamond/ecp5u_FPGA_BlinkLed/rst_gen.v" (library work)
+@N|stack limit increased to max
+Verilog syntax check successful!
+@N: CG364 :"/home/werlley/exemplos_lattice_diamond/ecp5u_FPGA_BlinkLed/top.sv":30:9:30:9|Synthesizing module work_/home/werlley/exemplos_lattice_diamond/ecp5u_FPGA_BlinkLed/top.sv_unit in library work.
+Selecting top level module hello
+@E: CG389 :"/home/werlley/exemplos_lattice_diamond/ecp5u_FPGA_BlinkLed/top.sv":11:8:11:15|Reference to undefined module rst_gen
+@N: CG364 :"/home/werlley/exemplos_lattice_diamond/ecp5u_FPGA_BlinkLed/top.sv":1:7:1:11|Synthesizing module hello in library work.
+@W: CG879 :"/home/werlley/exemplos_lattice_diamond/ecp5u_FPGA_BlinkLed/top.sv":18:18:18:27|Treating non-constant declarative assignment to variable cpt_next_s as a regular assign based on type - value could be overwritten in later writes. To ignore the dynamic initial value, please use the macro SYN_COMPATIBLE
+@W: CG141 :"/home/werlley/exemplos_lattice_diamond/ecp5u_FPGA_BlinkLed/top.sv":11:8:11:15|Creating black box for rst_gen
+	Making port clk_i an input
+	Making port rst_i an input
+	Making port rst_o an input
+@W: CG133 :"/home/werlley/exemplos_lattice_diamond/ecp5u_FPGA_BlinkLed/top.sv":9:6:9:10|Object rst_s is declared but not assigned. Either assign a value or remove the declaration.
+Running optimization stage 1 on hello .......
+@W: CL168 :"/home/werlley/exemplos_lattice_diamond/ecp5u_FPGA_BlinkLed/top.sv":11:8:11:15|Removing instance rst_inst because it does not drive other instances. To preserve this instance, use the syn_noprune synthesis directive.
+@W: CL169 :"/home/werlley/exemplos_lattice_diamond/ecp5u_FPGA_BlinkLed/top.sv":21:0:21:5|Pruning unused register cpt_s[23:0]. Make sure that there are no unused intermediate registers.
+@N: CL189 :"/home/werlley/exemplos_lattice_diamond/ecp5u_FPGA_BlinkLed/top.sv":21:0:21:5|Register bit led_o is always 0.
+Finished optimization stage 1 on hello (CPU Time 0h:00m:00s, Memory Used current: 186MB peak: 186MB)
+Running optimization stage 2 on hello .......
+@N: CL159 :"/home/werlley/exemplos_lattice_diamond/ecp5u_FPGA_BlinkLed/top.sv":2:16:2:20|Input clk_i is unused.
+Finished optimization stage 2 on hello (CPU Time 0h:00m:00s, Memory Used current: 186MB peak: 186MB)
+
+For a summary of runtime per design unit, please see file:
+==========================================================
+@L: /home/werlley/exemplos_lattice_diamond/ecp5u_FPGA_BlinkLed/impl1/synwork/layer0.duruntime
+
+
+Process took 0h:00m:01s realtime, 0h:00m:01s cputime
+# Mon Aug 18 21:37:01 2025
+
+###########################################################]
+@END
+Process took 0h:00m:01s realtime, 0h:00m:01s cputime
+# Mon Aug 18 21:37:01 2025
+
+###########################################################]

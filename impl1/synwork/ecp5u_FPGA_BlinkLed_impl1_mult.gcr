@@ -1,0 +1,8 @@
+i clk_i
+m 0 0
+u 3 29
+p {p:clk_i}{t:cpt_s[24:0].C}
+e ckid0_0 {t:cpt_s[24:0].C} sdffr
+c ckid0_0 {p:clk_i} port Unsupported/too complex instance on clock path
+l 0 0 0 0 0 0
+r 0 0 0 0 0 0 0 0

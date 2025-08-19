@@ -1,0 +1,10 @@
+NOTE Copyright (C), 1992-2010, Lattice Semiconductor Corporation *
+NOTE All Rights Reserved *
+NOTE DATE CREATED: Mon Aug 18 21:51:55 2025 *
+NOTE DESIGN NAME: blink *
+NOTE DEVICE NAME: LFE5U-45F-6CABGA381 *
+NOTE PIN ASSIGNMENTS *
+NOTE PINS led_o : L2 : out *
+NOTE PINS clk_i : P3 : in *
+NOTE CONFIGURATION MODE: JTAG *
+NOTE COMPRESSION: off *

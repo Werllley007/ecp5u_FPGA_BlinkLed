@@ -1,0 +1,26 @@
+@W: BN161 :"/home/werlley/exemplos_lattice_diamond/ecp5u_FPGA_BlinkLed/blink.sv":1:7:1:11|Net un1_cpt_s_8_axb_0 has multiple drivers .
+@W: BN161 :"/home/werlley/exemplos_lattice_diamond/ecp5u_FPGA_BlinkLed/blink.sv":1:7:1:11|Net un1_cpt_s_8_axb_1 has multiple drivers .
+@W: BN161 :"/home/werlley/exemplos_lattice_diamond/ecp5u_FPGA_BlinkLed/blink.sv":1:7:1:11|Net un1_cpt_s_8_axb_2 has multiple drivers .
+@W: BN161 :"/home/werlley/exemplos_lattice_diamond/ecp5u_FPGA_BlinkLed/blink.sv":1:7:1:11|Net un1_cpt_s_8_axb_3 has multiple drivers .
+@W: BN161 :"/home/werlley/exemplos_lattice_diamond/ecp5u_FPGA_BlinkLed/blink.sv":1:7:1:11|Net un1_cpt_s_8_axb_4 has multiple drivers .
+@W: BN161 :"/home/werlley/exemplos_lattice_diamond/ecp5u_FPGA_BlinkLed/blink.sv":1:7:1:11|Net un1_cpt_s_8_axb_5 has multiple drivers .
+@W: BN161 :"/home/werlley/exemplos_lattice_diamond/ecp5u_FPGA_BlinkLed/blink.sv":1:7:1:11|Net un1_cpt_s_8_axb_6 has multiple drivers .
+@W: BN161 :"/home/werlley/exemplos_lattice_diamond/ecp5u_FPGA_BlinkLed/blink.sv":1:7:1:11|Net un1_cpt_s_8_axb_7 has multiple drivers .
+@W: BN161 :"/home/werlley/exemplos_lattice_diamond/ecp5u_FPGA_BlinkLed/blink.sv":1:7:1:11|Net un1_cpt_s_8_axb_8 has multiple drivers .
+@W: BN161 :"/home/werlley/exemplos_lattice_diamond/ecp5u_FPGA_BlinkLed/blink.sv":1:7:1:11|Net un1_cpt_s_8_axb_9 has multiple drivers .
+@W: BN161 :"/home/werlley/exemplos_lattice_diamond/ecp5u_FPGA_BlinkLed/blink.sv":1:7:1:11|Net un1_cpt_s_8_axb_10 has multiple drivers .
+@W: BN161 :"/home/werlley/exemplos_lattice_diamond/ecp5u_FPGA_BlinkLed/blink.sv":1:7:1:11|Net un1_cpt_s_8_axb_11 has multiple drivers .
+@W: BN161 :"/home/werlley/exemplos_lattice_diamond/ecp5u_FPGA_BlinkLed/blink.sv":1:7:1:11|Net un1_cpt_s_8_axb_12 has multiple drivers .
+@W: BN161 :"/home/werlley/exemplos_lattice_diamond/ecp5u_FPGA_BlinkLed/blink.sv":1:7:1:11|Net un1_cpt_s_8_axb_13 has multiple drivers .
+@W: BN161 :"/home/werlley/exemplos_lattice_diamond/ecp5u_FPGA_BlinkLed/blink.sv":1:7:1:11|Net un1_cpt_s_8_axb_14 has multiple drivers .
+@W: BN161 :"/home/werlley/exemplos_lattice_diamond/ecp5u_FPGA_BlinkLed/blink.sv":1:7:1:11|Net un1_cpt_s_8_axb_15 has multiple drivers .
+@W: BN161 :"/home/werlley/exemplos_lattice_diamond/ecp5u_FPGA_BlinkLed/blink.sv":1:7:1:11|Net un1_cpt_s_8_axb_16 has multiple drivers .
+@W: BN161 :"/home/werlley/exemplos_lattice_diamond/ecp5u_FPGA_BlinkLed/blink.sv":1:7:1:11|Net un1_cpt_s_8_axb_17 has multiple drivers .
+@W: BN161 :"/home/werlley/exemplos_lattice_diamond/ecp5u_FPGA_BlinkLed/blink.sv":1:7:1:11|Net un1_cpt_s_8_axb_18 has multiple drivers .
+@W: BN161 :"/home/werlley/exemplos_lattice_diamond/ecp5u_FPGA_BlinkLed/blink.sv":1:7:1:11|Net un1_cpt_s_8_axb_19 has multiple drivers .
+@W: BN161 :"/home/werlley/exemplos_lattice_diamond/ecp5u_FPGA_BlinkLed/blink.sv":1:7:1:11|Net un1_cpt_s_8_axb_20 has multiple drivers .
+@W: BN161 :"/home/werlley/exemplos_lattice_diamond/ecp5u_FPGA_BlinkLed/blink.sv":1:7:1:11|Net un1_cpt_s_8_axb_21 has multiple drivers .
+@W: BN161 :"/home/werlley/exemplos_lattice_diamond/ecp5u_FPGA_BlinkLed/blink.sv":1:7:1:11|Net un1_cpt_s_8_axb_22 has multiple drivers .
+@W: BN161 :"/home/werlley/exemplos_lattice_diamond/ecp5u_FPGA_BlinkLed/blink.sv":1:7:1:11|Net un1_cpt_s_8_axb_23 has multiple drivers .
+@W: BN161 :"/home/werlley/exemplos_lattice_diamond/ecp5u_FPGA_BlinkLed/blink.sv":1:7:1:11|Net un1_cpt_s_8_axb_24 has multiple drivers .
+@W: MT420 |Found inferred clock blink|clk_i with period 5.00ns. Please declare a user-defined clock on port clk_i.

@@ -1,0 +1,8 @@
+/home/werlley/lscc/diamond/3.14/synpbase/bin/syn_nfilter  -link  -top  blink  -multisrs  /home/werlley/exemplos_lattice_diamond/ecp5u_FPGA_BlinkLed/impl1/synwork/ecp5u_FPGA_BlinkLed_impl1_comp.srs  -osyn  /home/werlley/exemplos_lattice_diamond/ecp5u_FPGA_BlinkLed/impl1/synwork/ecp5u_FPGA_BlinkLed_impl1_mult.srs  -log  /home/werlley/exemplos_lattice_diamond/ecp5u_FPGA_BlinkLed/impl1/synlog/ecp5u_FPGA_BlinkLed_impl1_multi_srs_gen.srr 
+relcom:../../../../lscc/diamond/3.14/synpbase/bin/syn_nfilter -link -top blink -multisrs ../synwork/ecp5u_FPGA_BlinkLed_impl1_comp.srs -osyn ../synwork/ecp5u_FPGA_BlinkLed_impl1_mult.srs -log ../synlog/ecp5u_FPGA_BlinkLed_impl1_multi_srs_gen.srr
+rc:0 success:1 runtime:1
+file:../synwork/ecp5u_FPGA_BlinkLed_impl1_comp.srs|io:i|time:1755564269|size:2900|exec:0|csum:325CD6B326DA8B5CF42F2AE441986017
+file:../synwork/ecp5u_FPGA_BlinkLed_impl1_mult.srs|io:o|time:1755564270|size:2403|exec:0|csum:
+file:../synlog/ecp5u_FPGA_BlinkLed_impl1_multi_srs_gen.srr|io:o|time:1755564270|size:1125|exec:0|csum:
+file:../../../../lscc/diamond/3.14/synpbase/linux_a_64/syn_nfilter|io:i|time:1727105226|size:18297968|exec:1|csum:A179E6D58C7EDD0C4675BB44BB120348
+file:../../../../lscc/diamond/3.14/synpbase/bin/syn_nfilter|io:i|time:1727105157|size:368|exec:1|csum:004E4455B64BA10AD6A92FB2301610E0

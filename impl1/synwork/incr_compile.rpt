@@ -1,0 +1,46 @@
+
+Copyright (C) 1994-2023 Synopsys, Inc.
+This Synopsys software and all associated documentation are proprietary to Synopsys, Inc.
+and may only be used pursuant to the terms and conditions of a written license agreement
+with Synopsys, Inc. All other use, reproduction, modification, or distribution of the
+Synopsys software or the associated documentation is strictly prohibited.
+Tool: Synplify Pro (R)
+Build: V-2023.09L-2
+Install: /home/werlley/lscc/diamond/3.14/synpbase
+OS: Ubuntu 25.04
+Hostname: werlley-ssd
+max virtual memory: unlimited (bytes)
+max user processes: 62590
+max stack size: unlimited (bytes)
+
+
+Implementation : impl1
+Synopsys HDL compiler and linker, Version comp202309synp1, Build 349R, Built Sep 17 2024 08:30:48, @5637152
+
+Modified Files: 3
+FID:  path (prevtimestamp, timestamp)
+7        /home/werlley/exemplos_lattice_diamond/ecp5u_FPGA_BlinkLed/blink.sv (N/A, 2025-08-18 21:44:20)
+0        /home/werlley/exemplos_lattice_diamond/ecp5u_FPGA_BlinkLed/rst_gen.v (N/A, 2025-08-18 21:44:08)
+1        /home/werlley/exemplos_lattice_diamond/ecp5u_FPGA_BlinkLed/top.sv (2025-08-18 21:41:59, N/A)
+
+*******************************************************************
+Modules that may have changed as a result of file changes: 2
+MID:  lib.cell.view
+2        work.blink.verilog may have changed because the following files changed:
+                        /home/werlley/exemplos_lattice_diamond/ecp5u_FPGA_BlinkLed/blink.sv (N/A, 2025-08-18 21:44:20) <-- (module definition)
+3        work.rst_gen.verilog may have changed because the following files changed:
+                        /home/werlley/exemplos_lattice_diamond/ecp5u_FPGA_BlinkLed/blink.sv (N/A, 2025-08-18 21:44:20) <-- (may instantiate this module)
+                        /home/werlley/exemplos_lattice_diamond/ecp5u_FPGA_BlinkLed/rst_gen.v (N/A, 2025-08-18 21:44:08) <-- (module definition)
+
+*******************************************************************
+Unmodified files: 5
+FID:  path (timestamp)
+2        /home/werlley/lscc/diamond/3.14/synpbase/lib/lucent/ecp5u.v (2024-08-22 09:53:58)
+3        /home/werlley/lscc/diamond/3.14/synpbase/lib/lucent/pmi_def.v (2024-09-23 12:26:27)
+4        /home/werlley/lscc/diamond/3.14/synpbase/lib/vlog/hypermods.v (2024-09-23 12:26:55)
+5        /home/werlley/lscc/diamond/3.14/synpbase/lib/vlog/scemi_objects.v (2024-09-23 12:26:55)
+6        /home/werlley/lscc/diamond/3.14/synpbase/lib/vlog/scemi_pipes.svh (2024-09-23 12:26:55)
+
+*******************************************************************
+Unchanged modules: 0
+MID:  lib.cell.view

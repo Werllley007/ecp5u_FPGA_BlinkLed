@@ -1,0 +1,1 @@
+@W: MT529 :"/home/werlley/exemplos_lattice_diamond/ecp5u_FPGA_BlinkLed/rst_gen.v":9:0:9:5|Found inferred clock blink|clk_i which controls 29 sequential elements including rst_inst.rst_cpt[2:0]. This clock has no specified timing constraint which may prevent conversion of gated or generated clocks and may adversely impact design performance. 

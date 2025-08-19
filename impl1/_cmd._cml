@@ -1,0 +1,1 @@
+-link -encrypt -top blink -osyn /home/werlley/exemplos_lattice_diamond/ecp5u_FPGA_BlinkLed/impl1/synwork/ecp5u_FPGA_BlinkLed_impl1_comp.srs /home/werlley/exemplos_lattice_diamond/ecp5u_FPGA_BlinkLed/impl1/synwork/layer0.srs  -jobname linker  

@@ -1,0 +1,21 @@
+---------------------------------------------------
+Report for cell blink
+   Instance path: blink
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                  SLIC	      22.00        100.0
+                                  LUT4	      14.00        100.0
+                                 IOBUF	          2        100.0
+                                PFUREG	         29        100.0
+                                RIPPLE	         13        100.0
+SUB MODULES
+                                  cell	      count    SLC Usage(%)
+                               rst_gen	          1        13.6
+---------------------------------------------------
+Report for cell rst_gen
+   Instance path: blink/rst_inst
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                  SLIC	       3.00        13.6
+                                  LUT4	       3.00        21.4
+                                PFUREG	          3        10.3

@@ -1,0 +1,2 @@
+@W: CG141 :"/home/werlley/exemplos_lattice_diamond/ecp5u_FPGA_BlinkLed/top.sv":13:8:13:15|Creating black box for rst_gen
+
